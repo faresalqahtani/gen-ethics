@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 9 – The Workplace Today</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "u9",
+  title: "Unit 9 · The Workplace Today",
+  intro: `<p>Privacy, testing, monitoring, health and safety, and how managers see workers. <b>CLO 6: Distinguish</b>, so show the difference between what is lawful, what is ethical, and what the people in the case did.</p>`,
+  prev: ["unit8.html", "Previous Chapter"],
+  next: ["unit10.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Privacy, legitimate interest and informed consent",
+      html: `
+<ul>
+<li><b>Privacy</b>: "<b>the right to be let alone</b>" and to <b>control personal information</b> about yourself.</li>
+<li><b>Legitimate interest</b>: a firm may care about <b>off-the-job conduct only if it affects work performance</b>.</li>
+<li><b>Informed consent</b> has <b>two parts</b>:
+<ul><li><b>Deliberation</b>: you have all the key facts.</li><li><b>Free choice</b>: no pressure.</li></ul></li>
+<li><b>Notification</b>: only <b>telling</b> people. It is <b>not the same as asking for consent</b>.</li>
+</ul>
+<div class="box"><b>Lawful ≠ ethical</b>An action can be legal and still be unethical if it breaks privacy or forces "consent". Part B case questions test exactly this.</div>`,
+      quiz: [
+        ["Privacy is described as:", "The right to be let alone and to control personal information", "The right to a high salary", "The right to strike", "The right to a warranty"],
+        ["A firm has a legitimate interest in off-the-job conduct only if it:", "Affects work performance", "Is on social media", "Happens at weekends", "Involves family"],
+        ["The two parts of informed consent are:", "Deliberation and free choice", "Notification and payment", "Seniority and due process", "Valid and reliable"],
+        ["Simply telling employees that cameras are installed is:", "Notification, not consent", "Informed consent", "Due process", "Collective bargaining"],
+        ["Drivers who refuse a test are suspended. Their \"consent\" lacks:", "Free choice", "Deliberation only", "Notification", "A warranty"]
+      ]
+    },
+    {
+      title: "Obtaining information: polygraphs, tests and monitoring",
+      html: `
+<ul>
+<li><b>Polygraph</b>: a lie-detector test. It may give <b>false positives</b>, labelling <b>honest people as liars</b>.</li>
+<li><b>Personality and drug tests</b>: ways of getting information about employees. They must be <b>fair and job-related</b>.</li>
+<li><b>Monitoring</b>: watching employees' work, e.g. <b>emails or screens</b>. It raises <b>privacy questions</b>.</li>
+</ul>
+<h3>Case: Brightline Logistics (fictional)</h3>
+<p>Managers put cameras recording <b>video and sound</b> in every van, <b>including lunch breaks</b>, and made all 200 drivers take a <b>polygraph</b>. Those who refused were <b>suspended without pay</b>. Both were legal.</p>
+<ul>
+<li><b>Rights affected:</b> privacy (breaks and private talk) and informed consent (no free choice).</li>
+<li><b>Lunch recording:</b> not connected to work performance, so there's no legitimate interest.</li>
+<li><b>Polygraph unethical because:</b> false positives, and refusing meant suspension, so it wasn't a free choice.</li>
+<li><b>Code rules:</b> monitor only work activities; tell drivers what is recorded and who sees it; use fair, reliable methods to investigate theft.</li>
+</ul>`,
+      quiz: [
+        ["A polygraph test may wrongly label honest people as liars. This is a:", "False positive", "False negative", "Valid result", "Reliable result"],
+        ["Personality and drug tests must be:", "Fair and job-related", "Secret", "Given only to managers", "Random and unexplained"],
+        ["Watching employees' emails or screens is called:", "Monitoring", "Notification", "Seniority", "Recall"],
+        ["In the Brightline case, recording drivers' lunch breaks is unethical mainly because:", "Lunch talk is not connected to work performance", "Cameras are expensive", "It is illegal", "Drivers don't eat lunch"],
+        ["A good code rule for Brightline would be:", "Monitor only work activities, never breaks or private conversations", "Record everything, always", "Suspend anyone who complains", "Force all staff to take polygraphs"]
+      ]
+    },
+    {
+      title: "Health and safety, Theory X/Y, parental leave",
+      html: `
+<ul>
+<li><b>Needless risks</b>: employers must not expose workers to risks that <b>could be avoided</b>.</li>
+<li><b>Right to refuse dangerous work</b>: employees may refuse work that puts them in <b>serious danger</b>.</li>
+<li><b>Voluntary assumption of risk</b>: a worker accepts a risk <b>only with informed consent</b>.</li>
+<li><b>Theory X / Theory Y</b> (<b>McGregor</b>):
+<ul><li><b>X</b>: workers <b>dislike work and avoid it</b>.</li><li><b>Y</b>: work is <b>natural and can be enjoyable</b>.</li></ul></li>
+<li><b>Gender-neutral parental leave</b>: lets <b>one parent stay at home longer</b> after maternity or paternity leave ends.</li>
+</ul>`,
+      quiz: [
+        ["A manager believes his staff find work natural and enjoyable. He follows:", "Theory Y", "Theory X", "Employment at will", "Strict liability"],
+        ["A worker can be said to have voluntarily accepted a risk only if there was:", "Informed consent", "A pay rise", "A union vote", "A written contract only"],
+        ["Employers must not expose workers to risks that could be avoided. These are:", "Needless risks", "Spillover costs", "Trade-offs", "Free riders"],
+        ["Theory X and Theory Y were proposed by:", "McGregor", "Galbraith", "Singer", "Bowie"],
+        ["Gender-neutral parental leave allows:", "One parent to stay home longer after maternity/paternity leave ends", "Only mothers to take leave", "Leave only for managers", "No leave at all"]
+      ]
+    }
+  ],
+  review: [
+    ["\"The right to be let alone\" is a definition of:", "Privacy", "Loyalty", "Seniority", "Due process"],
+    ["An employer fires a worker for a hobby that has no effect on work. This ignores the limit of:", "Legitimate interest", "Strict liability", "Seniority", "Free speech"],
+    ["Deliberation in informed consent means:", "Having all the key facts", "Being paid", "Being pressured", "Being told after the fact"],
+    ["Free choice in informed consent means:", "No pressure", "Free products", "Choosing a manager", "Free lunch"],
+    ["A sign saying \"You are being recorded\" is an example of:", "Notification", "Informed consent", "Due process", "A warranty"],
+    ["Why can polygraph results be unfair?", "They can give false positives", "They are always accurate", "They measure skills", "They are reliable and valid"],
+    ["Drug tests are acceptable only when they are:", "Fair and job-related", "Done in secret", "Done on all customers", "Used to punish unions"],
+    ["Monitoring employees' screens mainly raises questions of:", "Privacy", "Product safety", "Price fixing", "Comparable worth"],
+    ["\"It was legal, so it was fine.\" Why is this weak in a Part B answer?", "Being legal does not make an action fair or ethical", "Laws are always ethical", "Ethics don't matter at work", "Courts decide all ethics"],
+    ["A worker is asked to clean a tank with toxic fumes and no mask. She may use her:", "Right to refuse dangerous work", "Right to seniority", "Express warranty", "Right to strike only"],
+    ["A miner was never told about gas risks. Can the employer claim voluntary assumption of risk?", "No, there was no informed consent", "Yes, he took the job", "Yes, if he was paid", "Only if a union agreed"],
+    ["A manager who uses close supervision because he thinks workers are lazy follows:", "Theory X", "Theory Y", "Due process", "Ecological economics"],
+    ["Employers exposing workers to avoidable dangers is about:", "Needless risks", "Free riders", "Inbreeding", "Recalls"],
+    ["Which unit topic does privacy belong to?", "The Workplace Today (Unit 9)", "The Corporation (Unit 5)", "The Environment (Unit 7)", "The Consumer (Unit 6)"],
+    ["Unit 9 is linked to which CLO verb?", "Distinguish (CLO 6)", "Demonstrate (CLO 4)", "Anticipate (CLO 7)", "Solve (CLO 8)"],
+    ["In the Brightline case, which TWO rights were affected?", "Privacy and informed consent", "Seniority and warranty", "Free speech and recall", "Strict liability and due process"],
+    ["Suspending drivers who refused the polygraph means the test was:", "Not a free choice", "Fully voluntary", "Informed consent", "A valid test"],
+    ["A fair way for Brightline to investigate theft would be:", "Use fair, reliable methods instead of forcing polygraphs on all staff", "Polygraph everyone again", "Record all private calls", "Fire all drivers"],
+    ["Telling employees what is recorded and who can see it improves:", "Transparency and respect for privacy", "Price fixing", "Seniority", "Nepotism"],
+    ["Which view says work is natural and can be enjoyable?", "Theory Y", "Theory X", "Employment at will", "Dependence effect"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

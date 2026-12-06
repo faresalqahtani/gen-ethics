@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 6 – The Consumer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+const AR = (t) => `<span class="ar" lang="ar">${t}</span>`;
+window.PAGE = {
+  id: "u6",
+  title: "Unit 6 · The Consumer",
+  intro: `<p>Product safety, who pays for harm, warranties, pricing tricks and advertising. <b>CLO 5: Show your awareness</b>, so explain the problem and its effects.</p>`,
+  prev: ["unit5.html", "Previous Chapter"],
+  next: ["unit7.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Product safety: negligence, strict liability, standards",
+      html: `
+<ul>
+<li><b>Product safety</b> ${AR("سلامة المنتج")}: consumers <b>cannot test complex products</b> (cars, medicines), so they <b>depend on business</b> to make them safe.</li>
+<li><b>Negligence</b> ${AR("الإهمال")}: carelessness. <b>Before strict liability</b>, consumers had to <b>prove the maker was careless</b>, which is hard to do.</li>
+<li><b>Strict liability</b> ${AR("المسؤولية الصارمة")}: from the <b>1960s</b>, the maker <b>pays for harm from defects even if it was not careless</b>.</li>
+<li><b>Safety standards</b> ${AR("معايير السلامة")}: rules set by agencies such as the <b>CPSC (1972)</b> to prevent unreasonable risks of injury.</li>
+<li><b>Trade-off</b> ${AR("المفاضلة")}: safety rules <b>protect us</b> but <b>raise prices</b> and can <b>limit choice</b>.</li>
+</ul>
+<div class="box"><b>Negligence vs strict liability</b>Negligence: "You must prove they were careless." Strict liability: "The product was defective and hurt you, so they pay."</div>`,
+      quiz: [
+        ["Why do consumers depend on business for product safety?", "They cannot test complex products themselves", "They don't care about safety", "The law forbids testing", "Products are always safe"],
+        ["Under the negligence approach, consumers had to:", "Prove the maker was careless", "Prove nothing", "Pay for the maker's losses", "Return the product"],
+        ["The maker pays for harm from defects even if it was not careless. This is:", "Strict liability", "Negligence", "Limited liability", "Price gouging"],
+        ["The CPSC was set up in:", "1972", "1935", "1964", "1977"],
+        ["Safety rules protect us but raise prices and can limit choice. This is a:", "Trade-off", "Recall", "Class action", "Kickback"]
+      ]
+    },
+    {
+      title: "Recalls, class actions and warranties",
+      html: `
+<ul>
+<li><b>Recall</b> ${AR("استدعاء المنتج")}: asking customers to <b>return a faulty product</b> for repair, replacement or refund.</li>
+<li><b>Class action</b> ${AR("دعوى جماعية")}: <b>many harmed customers sue the company together</b>.</li>
+<li><b>Warranty</b> ${AR("الضمان")}: the seller's <b>promise about quality</b>:
+<ul>
+<li><b>Express warranty</b>: <b>stated clearly</b>, e.g. "2-year guarantee" printed on the box.</li>
+<li><b>Implied warranty</b>: not written, but the product <b>must work for its normal use</b>.</li>
+</ul></li>
+</ul>
+<div class="box"><b>Example</b>A new hair dryer doesn't heat up and the box promises nothing. The <b>implied</b> warranty is broken, because every hair dryer should heat up.</div>`,
+      quiz: [
+        ["A new hair dryer does not heat up, even though the box promises nothing. Which warranty is broken?", "Implied warranty", "Express warranty", "A safety standard", "Strict liability"],
+        ["A \"2-year guarantee\" printed clearly on the box is an:", "Express warranty", "Implied warranty", "Recall", "Class action"],
+        ["Asking customers to return a faulty product for repair, replacement or refund is a:", "Recall", "Class action", "Boycott", "Trade-off"],
+        ["Many harmed customers sue a company together. This is a:", "Class action", "Recall", "Collective bargaining", "Strike"],
+        ["A warranty is:", "The seller's promise about quality", "A type of tax", "A bribe", "An advertising trick"]
+      ]
+    },
+    {
+      title: "Pricing: price fixing, manipulative pricing, price gouging",
+      html: `
+<table>
+<tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+<tr><td><b>Price fixing</b> ${AR("تثبيت الأسعار")}</td><td>Competitors <b>agree on prices</b> instead of competing</td><td>Three phone shops secretly agree to charge the same high price</td></tr>
+<tr><td><b>Manipulative pricing</b> ${AR("التسعير المضلِّل")}</td><td>Using <b>price tricks</b>, e.g. a high price to make a product <b>look high-quality</b></td><td>A perfume priced very high only so buyers think it's luxury</td></tr>
+<tr><td><b>Price gouging</b> ${AR("المغالاة في الأسعار")}</td><td>Charging <b>very high prices when people urgently need</b> a product</td><td>Selling bottled water at 10× the price during a storm</td></tr>
+</table>
+<div class="box"><b>Why unethical?</b>All three take away the consumer's fair, informed choice. Fixing kills competition; manipulative pricing misleads; gouging exploits people in need.</div>`,
+      quiz: [
+        ["Three rival phone shops secretly agree to charge the same high price. This is:", "Price fixing", "Price gouging", "A recall", "Free speech"],
+        ["Charging very high prices when people urgently need a product is:", "Price gouging", "Price fixing", "Manipulative pricing", "A warranty"],
+        ["Setting a high price just to make a product look high-quality is:", "Manipulative pricing", "Price fixing", "Comparable worth", "Strict liability"],
+        ["Price fixing is unethical mainly because it:", "Removes real competition", "Lowers prices too much", "Improves product safety", "Helps consumers choose"],
+        ["A pharmacy triples mask prices during a pandemic. This is:", "Price gouging", "Price fixing", "Recall", "Implied warranty"]
+      ]
+    },
+    {
+      title: "Advertising: deception, dependence effect, free speech, targeted ads",
+      html: `
+<h3>Deception ${AR("الخداع")}: 4 advertising tricks</h3>
+<ol>
+<li><b>Ambiguous words</b>: vague words like "helps", "up to".</li>
+<li><b>Hidden facts</b>: leaving out important information.</li>
+<li><b>Exaggeration</b>: claims that go too far ("the best in the world").</li>
+<li><b>Psychological appeals</b>: playing on feelings, e.g. belonging ("all your friends have one").</li>
+</ol>
+<h3>Other key ideas</h3>
+<ul>
+<li><b>Dependence effect</b> ${AR("تأثير الاعتماد")}: <b>Galbraith</b>. The system that makes products also <b>makes us want them</b>.</li>
+<li><b>Free speech</b> ${AR("حرية التعبير")}: defenders say advertising is <b>protected free speech</b>, needed for a <b>free market</b>, and <b>pays for the media</b>.</li>
+<li><b>Targeted ads</b> ${AR("الإعلانات الموجَّهة")}: online ads based on <b>tracking</b>; raise problems of <b>privacy, discrimination and power</b>.</li>
+<li><b>Informed choice</b> ${AR("الاختيار المستنير")}: choosing freely with <b>true and complete information</b>.</li>
+</ul>
+<div class="box"><b>Ads aimed at children</b>Critics say they are unfair because children believe exaggerated ads easily, so companies sell to parents through their children. This can push families to spend on things they don't need and cause arguments at home.</div>`,
+      quiz: [
+        ["Which is one of the four advertising tricks of deception?", "Exaggeration", "Recall", "Strict liability", "Seniority"],
+        ["\"All your friends have one!\" is an example of:", "Psychological appeal", "Hidden facts", "Ambiguous words", "Express warranty"],
+        ["Galbraith's idea that the system making products also makes us want them is the:", "Dependence effect", "Tragedy of the commons", "Free rider problem", "Original position"],
+        ["Defenders of advertising argue that it:", "Is protected free speech and pays for the media", "Should be banned completely", "Is always deceptive", "Has no economic role"],
+        ["Targeted online ads raise problems of:", "Privacy, discrimination and power", "Product recalls", "Limited liability", "Seniority"]
+      ]
+    }
+  ],
+  review: [
+    ["Before strict liability, a harmed consumer usually had to prove:", "Negligence (the maker was careless)", "Nothing", "Price fixing", "A class action"],
+    ["Strict liability began in the:", "1960s", "1930s", "1990s", "1880s"],
+    ["The CPSC sets:", "Safety standards to prevent unreasonable injury risks", "Wage levels", "Stock prices", "Union rules"],
+    ["A downside of strict safety rules is that they can:", "Raise prices and limit choice", "Increase injuries", "Remove all warranties", "Lower quality on purpose"],
+    ["A car maker asks owners to bring cars back to fix faulty brakes. This is a:", "Recall", "Class action", "Price fixing", "Boycott"],
+    ["Thousands of customers harmed by a faulty phone battery sue together. This is a:", "Class action", "Recall", "Strike", "Kickback"],
+    ["An implied warranty means the product:", "Must work for its normal use", "Has a written guarantee", "Is free", "Can't be returned"],
+    ["\"Lasts up to 12 hours*\" with small print hiding conditions uses:", "Ambiguous words and hidden facts", "Strict liability", "An express warranty", "Price gouging"],
+    ["An ad claims a drink makes you \"the strongest person alive\". This is:", "Exaggeration", "Hidden facts", "Recall", "Informed choice"],
+    ["A gym ad leaves out that you must sign a 3-year contract. This is:", "Hidden facts", "Exaggeration", "Psychological appeal", "Free speech"],
+    ["Informed choice means choosing:", "Freely with true and complete information", "Whatever is cheapest", "What the ad tells you", "Without any information"],
+    ["Critics say ads aimed at children are unfair because:", "Children believe exaggerated ads easily", "Children never watch TV", "Ads are too short", "Parents don't buy products"],
+    ["Which is an effect of children's advertising on families?", "Spending on things they don't need and arguments at home", "Lower prices", "Better product safety", "More savings"],
+    ["\"Advertising is protected free speech\" is an argument made by:", "Defenders of advertising", "Critics of advertising", "Galbraith", "The CPSC"],
+    ["The Arabic term for \"price gouging\" is:", "المغالاة في الأسعار", "تثبيت الأسعار", "الخداع", "الضمان"],
+    ["The Arabic term for \"recall\" is:", "استدعاء المنتج", "دعوى جماعية", "المفاضلة", "الإهمال"],
+    ["An online shop shows higher prices to users it tracks as wealthy. This raises a problem of:", "Discrimination in targeted ads", "Strict liability", "Express warranty", "Product recall"],
+    ["Which pair are both pricing problems?", "Price fixing and price gouging", "Recall and warranty", "Negligence and strict liability", "Free speech and informed choice"],
+    ["Unit 6 is linked to which CLO verb?", "Show your awareness (CLO 5)", "Demonstrate (CLO 4)", "Distinguish (CLO 6)", "Solve (CLO 8)"],
+    ["A cereal box shows a cartoon hero and its ads run during kids' programmes. This is an example of:", "Advertising aimed at children", "Price fixing", "A recall", "Strict liability"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

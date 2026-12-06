@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 5 – The Corporation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+const AR = (t) => `<span class="ar" lang="ar">${t}</span>`;
+window.PAGE = {
+  id: "u5",
+  title: "Unit 5 · The Corporation",
+  intro: `<p>What a corporation is, who owns and runs it, and how a company builds ethics into its system. <b>CLO 4: Demonstrate</b>, so show the ethical issue and explain it.</p>`,
+  prev: ["index.html", "Home"],
+  next: ["unit6.html", "Next Chapter"],
+  topics: [
+    {
+      title: "What is a corporation? Ownership and control",
+      html: `
+<table>
+<tr><th>Term</th><th>Meaning (simple)</th></tr>
+<tr><td><b>Corporation</b> ${AR("الشركة / المؤسسة")}</td><td>A business the law treats as <b>one body, separate from its owners</b>.</td></tr>
+<tr><td><b>Limited liability</b> ${AR("المسؤولية المحدودة")}</td><td>Owners can lose <b>only what they invested</b>, not their personal property (house, car).</td></tr>
+<tr><td><b>Publicly held</b> ${AR("شركة مساهمة عامة")}</td><td>Shares <b>are sold to the public</b> (e.g. on a stock market).</td></tr>
+<tr><td><b>Privately held</b></td><td>Shares are <b>not</b> sold to the public.</td></tr>
+<tr><td><b>Stockholder</b> ${AR("المساهم")}</td><td>A person who <b>owns shares</b> in the company.</td></tr>
+<tr><td><b>Board of directors</b> ${AR("مجلس الإدارة")}</td><td>The group that <b>guides the company on behalf of the stockholders</b>.</td></tr>
+</table>
+<div class="box"><b>Example</b>If a café company with limited liability goes bankrupt, an owner who invested AED 50,000 loses that money, but the bank cannot take her house.</div>`,
+      quiz: [
+        ["If a company fails, its owners lose only the money they put into it. This is called:", "Limited liability", "Strict liability", "Price fixing", "A class action"],
+        ["A corporation is best described as:", "A business the law treats as one body, separate from its owners", "A group of workers in a union", "A government agency", "A partnership with unlimited liability"],
+        ["A company whose shares are sold to the public is:", "Publicly held", "Privately held", "A sole trader", "A cooperative"],
+        ["A person who owns shares in a company is a:", "Stockholder", "Director", "Consumer", "Whistle-blower"],
+        ["The group that guides the company on behalf of the stockholders is the:", "Board of directors", "Union", "Ethics committee only", "Customer panel"]
+      ]
+    },
+    {
+      title: "Corporate culture and institutionalising ethics",
+      html: `
+<table>
+<tr><th>Term</th><th>Meaning (simple)</th></tr>
+<tr><td><b>Corporate culture</b> ${AR("ثقافة المؤسسة")}</td><td>The <b>written and unwritten</b> values, beliefs and behaviours of a company.</td></tr>
+<tr><td><b>Institutionalising ethics</b> ${AR("مأسسة")}</td><td>Building ethics into the company system: <b>values, one code, a committee, training</b>.</td></tr>
+<tr><td><b>Code of ethics</b> ${AR("ميثاق الأخلاقيات")}</td><td>Written moral rules for <b>everyone, from the CEO to the cleaner</b>.</td></tr>
+<tr><td><b>Enforcement</b> ${AR("التنفيذ / الإنفاذ")}</td><td>Making sure the code is <b>actually followed</b>.</td></tr>
+</table>
+<div class="box"><b>Why enforcement matters</b>A code on the wall means nothing if no one checks it. A company can enforce it with an ethics committee, regular training, a reporting hotline, and fair discipline for people who break it.</div>
+<div class="box"><b>Answer frame</b>Meaning → "Institutionalising ethics is building ethics into the company system…" · Example → "For example, a bank holds yearly ethics training…" · Solution → "The company can solve this by…"</div>`,
+      quiz: [
+        ["The written and unwritten values, beliefs and behaviours of a company are its:", "Corporate culture", "Code of ethics only", "Board of directors", "Limited liability"],
+        ["Building ethics into the company system with values, one code, a committee and training is called:", "Institutionalising ethics", "Enforcement", "Nepotism", "Collective bargaining"],
+        ["A code of ethics should apply to:", "Everyone, from the CEO to the cleaner", "Only junior staff", "Only the board", "Only customers"],
+        ["Making sure the code of ethics is actually followed is:", "Enforcement", "Corporate culture", "Notification", "Recall"],
+        ["Which is the best way to enforce a code of ethics?", "An ethics committee, training and fair discipline", "Printing the code once and never mentioning it", "Letting each manager decide whether to follow it", "Keeping the code secret"]
+      ]
+    }
+  ],
+  review: [
+    ["Limited liability protects owners from losing:", "Their personal property", "Their invested money", "Their shares' value", "Nothing"],
+    ["Which statement about a corporation is true?", "The law treats it as separate from its owners", "It cannot own property", "Its owners are personally liable for all debts", "It has no board"],
+    ["Shares that are not sold to the public belong to a:", "Privately held company", "Publicly held company", "Government", "Union"],
+    ["Stockholders are represented by the:", "Board of directors", "Union", "CPSC", "Customers"],
+    ["\"The way things are done around here\", including unwritten habits, describes:", "Corporate culture", "Strict liability", "Due process", "Seniority"],
+    ["Which is NOT part of institutionalising ethics?", "Hiding ethical problems from staff", "Shared values", "One code of ethics", "Ethics training"],
+    ["A code of ethics is:", "Written moral rules for everyone in the company", "A secret password", "A sales target", "A law passed by government"],
+    ["A company has a code but nobody checks if it is followed. What is missing?", "Enforcement", "Limited liability", "Stockholders", "A board"],
+    ["Which Arabic term matches \"code of ethics\"?", "ميثاق الأخلاقيات", "المسؤولية المحدودة", "المساهم", "مجلس الإدارة"],
+    ["Which Arabic term matches \"limited liability\"?", "المسؤولية المحدودة", "ثقافة المؤسسة", "مأسسة", "التنفيذ"],
+    ["An investor buys shares in a listed airline. She is a:", "Stockholder", "Director", "Regulator", "Supplier"],
+    ["A family business whose shares are owned only by family members is:", "Privately held", "Publicly held", "A union", "A charity"],
+    ["The CEO breaks the code of ethics but is not disciplined. This shows weak:", "Enforcement", "Limited liability", "Product safety", "Seniority"],
+    ["Yearly ethics training for all staff is an example of:", "Institutionalising ethics", "Nepotism", "Price fixing", "Employment at will"],
+    ["Unit 5 links to which course learning outcome?", "CLO 4 – Demonstrate", "CLO 5 – Show awareness", "CLO 7 – Anticipate", "CLO 8 – Solve"],
+    ["A company's ethics committee mainly helps to:", "Guide and enforce ethical behaviour", "Set product prices", "Run the union", "Advertise products"],
+    ["Which best describes the board of directors?", "It guides the company for the stockholders", "It owns all the shares personally", "It is elected by customers", "It writes laws"],
+    ["A company with one clear code, a committee and training is likely to have:", "A stronger ethical culture", "No culture at all", "Unlimited liability", "More nepotism"],
+    ["Corporate culture includes:", "Both written and unwritten values", "Only written rules", "Only salaries", "Only laws"],
+    ["If a corporation is sued, normally who is sued?", "The corporation as one legal body", "Each cleaner personally", "Only the customers", "The government"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

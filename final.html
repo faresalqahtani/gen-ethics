@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Practice – GEN304 Ethics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "final",
+  title: "Final Exam Practice",
+  intro: `<p>50 new multiple-choice questions mixing Units 5–11, mostly real-life scenarios like the exam's Part D. Then 20 short-answer questions in exam style (Parts A, B and C) with model answers.</p>
+<div class="box"><b>Jump to</b><a href="#mcq">50 MCQ</a> · <a href="#short">20 Short answers</a></div>`,
+  prev: ["unit11.html", "Previous Chapter"],
+  next: ["index.html", "Back to Home"],
+  finalQuiz: [
+    ["A bakery company goes bankrupt. The bank cannot take the owners' homes. This is because of:", "Limited liability", "Strict liability", "A class action", "Due process"],
+    ["A company's posters say \"Integrity first\", but staff know managers reward cutting corners. The unwritten rule is part of its:", "Corporate culture", "Board of directors", "Limited liability", "Recall"],
+    ["A hospital adopts one code of ethics, sets up an ethics committee and trains all staff yearly. This is:", "Institutionalising ethics", "Employment at will", "Price fixing", "Nepotism"],
+    ["A toy maker's product injures a child. The court makes the maker pay even though it wasn't careless. This is:", "Strict liability", "Negligence", "Limited liability", "A trade-off"],
+    ["A new safety rule for cribs makes them more expensive. This shows a:", "Trade-off", "Free rider", "Kickback", "Recall"],
+    ["A phone maker asks owners to return phones with faulty batteries for free replacement. This is a:", "Recall", "Class action", "Boycott", "Warranty claim only"],
+    ["A new kettle won't boil water. The box promises nothing. Which warranty is broken?", "Implied warranty", "Express warranty", "No warranty exists", "Strict liability"],
+    ["Two cement companies secretly agree not to sell below a set price. This is:", "Price fixing", "Price gouging", "Manipulative pricing", "Free speech"],
+    ["After a flood, a shop sells bottled water at five times the normal price. This is:", "Price gouging", "Price fixing", "A recall", "An incentive"],
+    ["A shampoo ad says it \"helps reduce up to 90% of frizz\". Which trick?", "Ambiguous words", "Hidden facts", "Recall", "Free speech"],
+    ["Galbraith argues companies create the very wants they then satisfy. This is the:", "Dependence effect", "Tragedy of the commons", "Original position", "Theory X"],
+    ["An app tracks your location to show you ads, and shows different prices to different groups. Concerns include:", "Privacy and discrimination", "Strict liability and recall", "Seniority and nepotism", "Due process and just cause"],
+    ["A factory's smoke causes asthma in nearby families who never bought its products. This is a:", "Spillover cost", "Trade-off", "Subsidy", "Warranty"],
+    ["Herders each add more goats to a shared field until the grass is gone. This shows:", "The tragedy of the commons", "The free rider problem", "Ecological economics", "Comparable worth"],
+    ["One hotel does nothing for the beach but benefits when others clean it. It is a:", "Free rider", "Whistle-blower", "Regulator", "Stockholder"],
+    ["A government gives tax cuts to firms that switch to recyclable packaging. This is an:", "Incentive", "Regulation", "Spillover cost", "Externality"],
+    ["Firms can buy and sell the right to emit a limited amount of CO₂. This is:", "Tradable permits", "Subsidies", "Recalls", "Regulations only"],
+    ["\"Save the coral reef because tourism brings us money\" is the:", "Human-centred view", "Nature-centred view", "Original position", "Free speech view"],
+    ["A policy-maker imagines not knowing whether she'll live now or in 100 years before deciding on oil drilling. She uses the:", "Original position", "Dependence effect", "Theory Y", "Seven factors"],
+    ["Peter Singer would argue factory farming is wrong mainly because:", "It causes animal pain, which counts morally", "It is too cheap", "It creates jobs", "It is legal"],
+    ["A manager fires a worker without any reason, saying \"I owe you nothing beyond the contract\". He follows:", "Employment at will", "Due process", "Just cause", "Comparable worth"],
+    ["A typing test for a typist that measures typing skill is:", "Valid", "Reliable only", "Biased", "Nepotistic"],
+    ["An interviewer asks a female candidate if she plans to have children. The interview is not:", "Job-related", "Reliable", "Valid", "Seniority-based"],
+    ["A director hires his nephew over better candidates. This is:", "Nepotism", "Seniority", "Inbreeding", "Due process"],
+    ["A worker is dismissed for posting photos of his holiday, which had nothing to do with work. This violates:", "Just cause", "Seniority", "Express warranty", "Price fixing"],
+    ["Union leaders and management meet to agree on wages and hours. This is:", "Collective bargaining", "A corporate campaign", "A secondary boycott", "Nepotism"],
+    ["Customers stop shopping at stores that sell a striking factory's products. This is a:", "Secondary boycott", "Primary boycott", "Direct strike", "Sympathetic strike"],
+    ["Port workers strike to support striking truck drivers from another union. This is a:", "Sympathetic strike", "Direct strike", "Primary boycott", "Corporate campaign"],
+    ["A company asks staff to sign a form after the cameras are already installed. This is:", "Notification, not real informed consent", "Informed consent", "Due process", "Collective bargaining"],
+    ["A firm tracks what staff do on weekends that has no link to their work. This oversteps:", "Legitimate interest", "Strict liability", "Seniority", "Comparable worth"],
+    ["An honest employee fails a polygraph and is labelled a thief. This is a:", "False positive", "Valid result", "Reliable result", "False negative"],
+    ["A worker refuses to enter a collapsing building without safety gear. She is using her:", "Right to refuse dangerous work", "Right to strike only", "Express warranty", "Seniority"],
+    ["A chemical plant never told workers about cancer risks. It cannot claim:", "Voluntary assumption of risk", "Limited liability", "Free speech", "Recall"],
+    ["A manager gives staff freedom because she believes they enjoy meaningful work. She follows:", "Theory Y", "Theory X", "Employment at will", "Dependence effect"],
+    ["A purchasing officer owns shares in one of the suppliers bidding for a contract. This is a:", "Conflict of interest (financial investment)", "Trade secret", "Recall", "Free rider"],
+    ["An employee uses the company's printing room to print flyers for his private business. This is:", "Abuse of official position", "Insider trading", "Job-hopping", "Whistle-blowing"],
+    ["A finance worker sells his shares the day before bad results are announced. This is:", "Insider trading", "Seniority", "Collective bargaining", "Nepotism"],
+    ["A chef moves to a rival restaurant and uses her cooking skills, but not her old employer's secret sauce recipe. This is:", "Acceptable job-hopping", "Stealing a trade secret", "Insider trading", "A kickback"],
+    ["A supplier pays a manager 5% of every order he places with them. This is a:", "Kickback", "Express warranty", "Subsidy", "Recall"],
+    ["A U.S. company pays a foreign minister to win a contract. This breaks the:", "FCPA (1977)", "Wagner Act (1935)", "Civil Rights Act (1964)", "CPSC (1972)"],
+    ["Judging a gift, \"Is the receiver about to decide on the giver's contract?\" relates to:", "Position/decision-making power and circumstances", "Industry practice only", "The colour of the gift", "The receiver's age"],
+    ["An employee leaks wrongdoing only to embarrass a boss he hates. Under Bowie, he fails:", "The right moral motive", "Strong evidence", "Chance of success", "Dangers analysed"],
+    ["A nurse goes straight to the media without telling hospital managers. Which Bowie condition did she skip?", "Internal channels first", "Right motive", "Strong evidence", "Chance of success"],
+    ["\"If I speak up, my whole career is over forever\" (exaggerated) to excuse ignoring danger is:", "Rationalising", "Public interest", "Loyalty", "Due process"],
+    ["A company refuses to hire anyone over 50. This is:", "Disparate treatment", "Disparate impact", "Comparable worth", "Seniority"],
+    ["A requirement of a university degree for a cleaning job, which excludes one group far more, may cause:", "Disparate impact", "Disparate treatment", "Insider trading", "Price fixing"],
+    ["A manager says \"women can't handle pressure\". This is:", "Attitudinal evidence", "Statistical evidence", "A valid test", "Due process"],
+    ["Women earn 20% less on average at a firm. On its own, this:", "Does not conclusively prove discrimination", "Proves discrimination", "Is attitudinal evidence", "Is disparate treatment"],
+    ["\"Discrimination treats people unequally for reasons that have nothing to do with the job\" is the:", "Justice argument", "Utilitarian argument", "Kantian argument", "Human-centred view"],
+    ["A city pays its mostly-female librarians less than mostly-male park staff of equal skill and effort. The fix proposed by comparable worth is:", "Put both jobs on the same pay scale", "Fire the librarians", "Pay by seniority only", "Ban women from park jobs"]
+  ],
+  shortAnswers: [
+    ["(Part A) What is a conflict of interest? Why is it a problem for the company? [2]", "A conflict of interest is a personal link, such as family, friends or money, that could affect an employee's work decision. It is a problem because the company can no longer trust that the decision is fair and in its interest."],
+    ["(Part A) Give ONE realistic example of a conflict of interest at work. [1.5]", "For example, a hiring manager interviews her best friend for a job and gives her the highest score."],
+    ["(Part A) An accountant learns her brother's firm has bid for a contract she must evaluate. What should she do, and why? [1.5]", "She should tell her manager about the link and step away from the decision, so a colleague evaluates the bids. This keeps the process fair and protects her loyalty to the company."],
+    ["(Part A) Why do critics say advertising aimed at children is unfair? Is it moral? [1.5]", "Critics say it is unfair because children believe exaggerated ads easily, so companies sell to parents through their children. It is not moral, because it takes advantage of people who cannot judge ads well."],
+    ["(Part A) Name TWO advertising tricks and explain ONE effect on families. [2]", "Exaggeration and psychological appeals (belonging: \"all your friends have one\"). They can push families to spend money on things they don't need and cause arguments at home."],
+    ["(Part A) Explain the difference between disparate treatment and disparate impact. [2]", "Disparate treatment means treating people differently because of their group, e.g. refusing to hire women. Disparate impact means a rule that looks neutral harms one group much more than others, even if no one intends it."],
+    ["(Part A) A courier company only hires drivers taller than 1.85 m, though height doesn't affect driving. Suggest ONE solution. [1.5]", "Replace the height rule with a job-related test, such as a driving test, so the company hires people for their ability, not their body size."],
+    ["(Part B – Brightline) Identify TWO rights of the drivers that were affected. [1]", "The right to privacy (lunch breaks and private conversations are their own business) and the right to informed consent (they had no free choice about the tests)."],
+    ["(Part B – Brightline) Is recording the drivers' lunch breaks connected to their work performance? [1]", "No. A company has a legitimate interest only in conduct that affects work performance; what drivers say during lunch does not."],
+    ["(Part B – Brightline) The polygraph tests were legal. Give TWO reasons why they may still be unethical. [2]", "First, polygraphs can give false positives, so honest drivers may be labelled thieves. Second, drivers who refused were suspended, so taking the test was not a free choice. Being legal does not make an action fair."],
+    ["(Part B – Brightline) Suggest TWO rules for a code of conduct for this company. [2]", "Monitor only work activities, never breaks or private conversations; tell drivers what is recorded and who can see it; use fair, reliable methods to investigate theft instead of forcing all staff to take polygraphs."],
+    ["(Part C) Write an 80–100 word essay: should companies, not governments, pay to clean ocean plastic? Include the tragedy of the commons, spillover cost, incentives, an example and a conclusion. [7]", "I agree that companies should pay most of the cost, because they profit from plastic packaging. The oceans are a commons: every firm uses them for its own benefit, so together they overuse and damage them. Plastic waste is a spillover cost, paid by fishers and coastal families outside the sale. Governments could offer incentives, such as tax cuts for recyclable packaging, which reward firms for doing more. For example, after England introduced a charge on plastic bags in 2015, their use fell sharply. In conclusion, polluting firms should pay first. (91 words)"],
+    ["What is institutionalising ethics? Give two ways a company can do it.", "Building ethics into the company system so it is part of how the firm works. Ways: shared values, one code of ethics for everyone, an ethics committee, regular training, and enforcement of the code."],
+    ["Explain the difference between negligence and strict liability.", "Under negligence, a harmed consumer had to prove the maker was careless. Under strict liability (from the 1960s), the maker pays for harm caused by defects even if it was not careless."],
+    ["Explain express and implied warranties with an example of each.", "Express: a clearly stated promise, e.g. \"2-year guarantee\" on the box. Implied: the product must work for its normal use even if nothing is written, e.g. a kettle must boil water."],
+    ["Name the three tools for reducing pollution and give one drawback of regulations.", "Regulations, incentives, and pricing and permits. Drawbacks of regulations: too strict, one size fits all, no reason to improve beyond the rule, or they may cause closures."],
+    ["Explain just cause and due process.", "Just cause: reasons for discipline or dismissal must deal with job performance. Due process: fair procedures must be followed before an employee is punished, e.g. hearing their side and allowing an appeal."],
+    ["What are the two parts of informed consent, and how is notification different?", "Deliberation (having all the key facts) and free choice (no pressure). Notification only tells people about something; it does not ask for their agreement."],
+    ["List Bowie's five conditions for justified whistle-blowing.", "Right moral motive; internal channels first; strong evidence; dangers analysed; a chance of success."],
+    ["List the seven factors for judging whether a gift is acceptable.", "Value; purpose; circumstances; the receiver's position and decision-making power; industry practice; company policy; the law."]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

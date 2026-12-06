@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 10 – Moral Choices Facing Employees</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+const AR = (t) => `<span class="ar" lang="ar">${t}</span>`;
+window.PAGE = {
+  id: "u10",
+  title: "Unit 10 · Moral Choices Facing Employees",
+  intro: `<p>Loyalty, conflicts of interest, secrets, bribes and whistle-blowing. <b>CLO 7: Anticipate</b>, so decide what an employee should do, and why.</p>`,
+  prev: ["unit9.html", "Previous Chapter"],
+  next: ["unit11.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Loyalty and conflicts of interest",
+      html: `
+<ul>
+<li><b>Loyalty</b> ${AR("الولاء")}: honest work in the firm's interest, <b>within moral limits</b>.</li>
+<li><b>Conflict of interest</b> ${AR("تضارب المصالح")}: a <b>personal link</b> (family, friends, money) that <b>could affect a work decision</b>. It's a problem because the company can no longer trust the decision is fair and in its interest.</li>
+<li><b>Financial investment</b> ${AR("الاستثمار المالي")}: owning <b>shares in a supplier, customer or distributor</b> can create a conflict.</li>
+<li><b>Abuse of official position</b> ${AR("إساءة استخدام المنصب الرسمي")}: using your <b>job title or company resources</b> for your own benefit.</li>
+<li><b>Insider trading</b> ${AR("التداول من الداخل")}: buying or selling shares using <b>information the public does not have</b>.</li>
+</ul>
+<div class="box"><b>Model decision</b>An accountant's brother's firm bids for a contract she must evaluate. She should <b>tell her manager and step away</b> so a colleague evaluates the bids. This keeps the process fair and protects her loyalty.</div>`,
+      quiz: [
+        ["A personal link (family, friends, money) that could affect a work decision is a:", "Conflict of interest", "Trade secret", "Kickback", "Recall"],
+        ["Loyalty means honest work in the firm's interest:", "Within moral limits", "No matter what", "Only when paid extra", "Only for managers"],
+        ["Owning shares in a supplier your company buys from can create a:", "Conflict of interest", "Limited liability", "Warranty", "Strike"],
+        ["Using the company's money to pay for your own birthday party is:", "Abuse of official position", "Insider trading", "Job-hopping", "Due process"],
+        ["Buying shares because you secretly know about a merger before it's announced is:", "Insider trading", "Seniority", "Free riding", "Price fixing"]
+      ]
+    },
+    {
+      title: "Confidential information: proprietary data, trade secrets, job-hopping",
+      html: `
+<table>
+<tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+<tr><td><b>Proprietary data</b> ${AR("براءة الاختراع / حقوق النشر")}</td><td>Information <b>protected by law but not secret</b></td><td>Patents and copyrights</td></tr>
+<tr><td><b>Trade secret</b> ${AR("الأسرار التجارية")}</td><td>Valuable information the company <b>keeps confidential</b></td><td>A secret drink formula</td></tr>
+<tr><td><b>Job-hopping</b> ${AR("التنقل بين الوظائف")}</td><td>Moving between employers</td><td>You may take <b>skills and know-how</b>, <b>not files or secrets</b></td></tr>
+</table>
+<div class="box"><b>Rule of thumb</b>What's in your head (general skills) goes with you. What's on the company's drives (files, customer lists, formulas) stays.</div>`,
+      quiz: [
+        ["Patents and copyrights are examples of:", "Proprietary data", "Trade secrets", "Kickbacks", "Spillover costs"],
+        ["A soft drink company's confidential recipe is a:", "Trade secret", "Copyright", "Warranty", "Recall"],
+        ["When job-hopping, an employee may take:", "Skills and know-how", "Customer files", "Secret formulas", "Company laptops"],
+        ["Proprietary data is information that is:", "Protected by law but not secret", "Secret and unprotected", "Free for anyone to copy", "Only about salaries"],
+        ["An engineer copies design files to a USB before joining a rival. This is wrong because:", "He is taking company files/secrets, not just skills", "Job-hopping is illegal", "He has seniority", "It is a recall"]
+      ]
+    },
+    {
+      title: "Bribes, kickbacks, gifts and the FCPA",
+      html: `
+<ul>
+<li><b>Bribe</b> ${AR("رشوة")}: a payment or favour to make someone <b>act against their duty</b>.</li>
+<li><b>Kickback</b> ${AR("عمولة غير مشروعة")}: part of the deal <b>paid back to the person who chose the supplier</b>.</li>
+<li><b>FCPA (1977)</b> ${AR("قانون ممارسات الفساد الأجنبية")}: U.S. law that <b>bans bribing foreign officials</b>.</li>
+</ul>
+<h3>Seven factors for judging a gift ${AR("سبعة عوامل")}</h3>
+<ol>
+<li><b>Value</b> of the gift</li>
+<li><b>Purpose</b> (why is it given?)</li>
+<li><b>Circumstances</b> (e.g. during a contract decision?)</li>
+<li>Receiver's <b>position and decision-making power</b></li>
+<li><b>Industry practice</b></li>
+<li><b>Company policy</b></li>
+<li>The <b>law</b></li>
+</ol>
+<div class="box"><b>Memory trick</b>"<b>V</b>ery <b>P</b>oor <b>C</b>hoices <b>P</b>ut <b>I</b>ntegrity <b>C</b>lose to <b>L</b>osing": Value, Purpose, Circumstances, Position, Industry, Company policy, Law.</div>`,
+      quiz: [
+        ["A payment or favour to make someone act against their duty is a:", "Bribe", "Kickback", "Warranty", "Subsidy"],
+        ["Part of a deal paid back to the purchasing manager who chose the supplier is a:", "Kickback", "Bribe to a foreign official", "Recall", "Dividend"],
+        ["The FCPA (1977) bans:", "Bribing foreign officials", "Price fixing", "Firing union members", "Job discrimination"],
+        ["Which is one of the seven factors for judging a gift?", "Decision-making power of the receiver", "The colour of the wrapping", "The receiver's age", "The weather"],
+        ["A supplier sends an expensive watch to a manager during contract evaluation. Which factor makes this most suspicious?", "Circumstances (timing during a decision)", "Industry practice is always fine", "The law never applies", "Value doesn't matter"]
+      ]
+    },
+    {
+      title: "Whistle-blowing and divided loyalties",
+      html: `
+<ul>
+<li><b>Whistle-blowing</b> ${AR("الإبلاغ عن المخالفات")}: telling the <b>public or a government agency</b> about wrongdoing in your organisation.</li>
+<li><b>Public interest</b> ${AR("المصلحة العامة")}: protecting the public can <b>matter more than loyalty</b> to colleagues.</li>
+<li><b>Self-interest / rationalising</b> ${AR("المصلحة الشخصية / التبرير")}: rationalising means <b>exaggerating the cost to ourselves</b> to excuse harm to others.</li>
+<li><b>Divided loyalties</b> ${AR("الولاءات المتضاربة")}: when duties to the <b>employer, friends and outsiders clash</b>.</li>
+</ul>
+<h3>Bowie's five conditions ${AR("شروط بوي الخمسة")}</h3>
+<ol>
+<li><b>Right motive</b>: to prevent harm, not revenge.</li>
+<li><b>Internal channels first</b>: try inside the company before going public.</li>
+<li><b>Strong evidence</b>.</li>
+<li><b>Dangers analysed</b>: how serious, how soon, how certain.</li>
+<li><b>Chance of success</b>.</li>
+</ol>`,
+      quiz: [
+        ["Telling the public or a government agency about wrongdoing in your organisation is:", "Whistle-blowing", "Insider trading", "Job-hopping", "Collective bargaining"],
+        ["According to Bowie, a whistle-blower who reports only to take revenge fails the condition of:", "The right moral motive", "Strong evidence", "Chance of success", "Internal channels"],
+        ["Bowie says that before going public, a whistle-blower should usually:", "Use internal channels first", "Post on social media", "Quit immediately", "Ask a competitor"],
+        ["Exaggerating the cost to ourselves to excuse harm to others is:", "Rationalising", "Public interest", "Due process", "Loyalty"],
+        ["When duties to the employer, friends and outsiders clash, this is:", "Divided loyalties", "Limited liability", "Strict liability", "Seniority"]
+      ]
+    }
+  ],
+  review: [
+    ["Which Arabic term means \"conflict of interest\"?", "تضارب المصالح", "الأسرار التجارية", "رشوة", "الولاء"],
+    ["A hiring manager gives her best friend the highest interview score. This is a:", "Conflict of interest", "Trade secret", "Kickback", "Recall"],
+    ["Why is a conflict of interest a problem for the company?", "It can't trust the decision is fair and in its interest", "It increases sales", "It is always illegal", "It helps loyalty"],
+    ["What should an employee with a conflict of interest usually do?", "Disclose it and step away from the decision", "Hide it", "Decide quickly", "Ask the relative to lower the bid"],
+    ["Using the company car for a family holiday without permission is:", "Abuse of official position", "Insider trading", "Job-hopping", "Free speech"],
+    ["Insider trading uses:", "Information the public does not have", "Public news", "Advertising", "Union data"],
+    ["A company's patent is:", "Proprietary data", "A trade secret", "A kickback", "A bribe"],
+    ["Which may a job-hopper legally take to a new employer?", "General skills and know-how", "Secret formulas", "Client files", "Internal reports"],
+    ["The FCPA was passed in:", "1977", "1935", "1964", "1972"],
+    ["Paying a foreign customs officer to speed up a shipment illegally breaks the:", "FCPA", "Wagner Act", "Civil Rights Act", "CPSC"],
+    ["Which is NOT one of the seven factors for judging a gift?", "The receiver's nationality", "Value", "Company policy", "The law"],
+    ["A small calendar given to all clients at New Year, allowed by company policy, is most likely:", "An acceptable gift", "A bribe", "A kickback", "Insider trading"],
+    ["Bowie's conditions include all EXCEPT:", "Getting paid for reporting", "Right motive", "Strong evidence", "Chance of success"],
+    ["A worker reports pollution to the government without any evidence. Which Bowie condition fails?", "Strong evidence", "Right motive", "Internal channels", "Dangers analysed"],
+    ["\"Protecting the public can matter more than loyalty to colleagues\" describes:", "Public interest", "Rationalising", "Nepotism", "Seniority"],
+    ["\"If I report this, I'll never find another job\" (exaggerated) to excuse silence is:", "Rationalising self-interest", "Due process", "Public interest", "Informed consent"],
+    ["Unit 10 is linked to which CLO verb?", "Anticipate (CLO 7)", "Demonstrate (CLO 4)", "Show awareness (CLO 5)", "Solve (CLO 8)"],
+    ["An employee discovers her manager is dumping toxic waste. Under Bowie, her first step should normally be:", "Report through internal channels", "Go straight to the media", "Ignore it", "Take revenge"],
+    ["A kickback differs from a general bribe because it is:", "Part of the deal paid back to the person who chose the supplier", "Always legal", "Paid by the government", "A type of warranty"],
+    ["Loyalty that requires lying to customers is:", "Beyond the moral limits of loyalty", "Required loyalty", "Due process", "Public interest"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>
